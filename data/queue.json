@@ -3818,7 +3818,7 @@
       "id": "q_20260902T185300_7270610662198365446",
       "tiktok_id": "7270610662198365446",
       "source_url": "https://www.tiktok.com/@_lukasmax/video/7270610662198365446",
-      "status": "scheduled",
+      "status": "published",
       "scheduled_at": "2026-12-08T19:27:00-03:00",
       "scheduled_at_utc": "2026-12-08T22:27:00+00:00",
       "slot_id": "wd-prime",
@@ -3838,13 +3838,13 @@
       "max_attempts": 3,
       "next_attempt_at": null,
       "last_error": null,
-      "container_id": null,
-      "container_created_at": null,
-      "claimed_at": null,
-      "claimed_by_run": null,
-      "instagram_media_id": null,
-      "permalink": null,
-      "published_at": null,
+      "container_id": "18036832781913893",
+      "container_created_at": "2026-12-08T22:36:40.138108+00:00",
+      "claimed_at": "2026-12-08T22:36:39.140574+00:00",
+      "claimed_by_run": "48178181245",
+      "instagram_media_id": "18117951377142430",
+      "permalink": "https://www.instagram.com/reel/DgtF50WSPPQ/",
+      "published_at": "2026-12-08T22:37:29.266772+00:00",
       "history": [
         {
           "at": "2026-08-08T23:56:58.739871+00:00",
@@ -3872,6 +3872,19 @@
           "to": "scheduled",
           "by": "local",
           "note": "pronto para o cron publicar"
+        },
+        {
+          "at": "2026-12-08T22:36:39.140592+00:00",
+          "from": "scheduled",
+          "to": "publishing",
+          "by": "ci",
+          "note": "claim do run 48178181245"
+        },
+        {
+          "at": "2026-12-08T22:37:29.266792+00:00",
+          "from": "publishing",
+          "to": "published",
+          "by": "ci"
         }
       ],
       "caption_ref": "data/captions/7270610662198365446.json",
