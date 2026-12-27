@@ -11418,7 +11418,7 @@
       "id": "q_20261022T172100_7179348516119088389",
       "tiktok_id": "7179348516119088389",
       "source_url": "https://www.tiktok.com/@_lukasmax/video/7179348516119088389",
-      "status": "scheduled",
+      "status": "published",
       "scheduled_at": "2026-12-27T18:21:00-03:00",
       "scheduled_at_utc": "2026-12-27T21:21:00+00:00",
       "slot_id": "we-evening",
@@ -11438,13 +11438,13 @@
       "max_attempts": 3,
       "next_attempt_at": null,
       "last_error": null,
-      "container_id": null,
-      "container_created_at": null,
-      "claimed_at": null,
-      "claimed_by_run": null,
-      "instagram_media_id": null,
-      "permalink": null,
-      "published_at": null,
+      "container_id": "18039156065913893",
+      "container_created_at": "2026-12-27T21:21:01.182062+00:00",
+      "claimed_at": "2026-12-27T21:21:00.372546+00:00",
+      "claimed_by_run": "52144120798",
+      "instagram_media_id": "18115200634908621",
+      "permalink": "https://www.instagram.com/reel/Dhd4WUgSMji/",
+      "published_at": "2026-12-27T21:21:41.281777+00:00",
       "history": [
         {
           "at": "2026-08-08T23:56:58.745043+00:00",
@@ -11472,6 +11472,19 @@
           "to": "scheduled",
           "by": "local",
           "note": "pronto para o cron publicar"
+        },
+        {
+          "at": "2026-12-27T21:21:00.372563+00:00",
+          "from": "scheduled",
+          "to": "publishing",
+          "by": "ci",
+          "note": "claim do run 52144120798"
+        },
+        {
+          "at": "2026-12-27T21:21:41.281803+00:00",
+          "from": "publishing",
+          "to": "published",
+          "by": "ci"
         }
       ],
       "caption_ref": "data/captions/7179348516119088389.json",
